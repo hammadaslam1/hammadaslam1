@@ -65,7 +65,6 @@ const hammad = {
 
 | Project | Description | Stack |
 |---|---|---|
-| **Powertec** | Enterprise compliance & document management platform | Next.js, Prisma, MySQL |
 | **OpinioMine** | NLP-based customer reviews classification system | Python, NLP, MERN |
 | **Smart FYPMS** | Smart Final Year Project Management System | MERN Stack |
 | **Chat App - Admin/Users** | Real-time multi-user chat application | Next.js, Socket.io |
