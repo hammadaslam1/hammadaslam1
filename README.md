@@ -99,6 +99,10 @@ const hammad = {
   <img src="https://skillicons.dev/icons?i=codepen" height="45" />
 </a>
 
+<a href="https://instagram.com/hammadaslam10" target="_blank">
+  <img src="https://skillicons.dev/icons?i=instagram" height="45" />
+</a>
+
 </div>
 
 ---
