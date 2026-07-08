@@ -26,6 +26,7 @@ const hammad = {
     "MERN Stack",
     "TypeScript",
     "React Native",
+    "Python"
   ],
   currentlyWorkingOn: [
     "Enterprise-grade web applications",
