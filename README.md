@@ -2,7 +2,7 @@
 
 # Muhammad Hammad Aslam
 
-### Software Engineer | MERN Stack | Next.js Developer
+### Software Engineer | MERN Stack | Next.js | Python
 
 <p>
 Building scalable web applications, real-time systems, and modern full-stack solutions.
