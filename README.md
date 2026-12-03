@@ -110,6 +110,8 @@ const hammad = {
 
 ## 📊 GitHub Stats
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=hammadaslam1&theme=2)](https://git-wrapped.com/profiles/hammadaslam1?theme=2)
+
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=hammadaslam1&locale=en&mode=daily&theme=react&hide_border=true&border_radius=10" height="220" />
